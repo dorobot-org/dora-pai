@@ -1,0 +1,8 @@
+cool_target_mC=42000
+stop_temp_c=90
+observation_c=85
+workers=4,6,8
+duration_s_per_stage=600
+firmware_thermal_controls=unchanged
+memory_mib_per_worker=192
+interval_s=5

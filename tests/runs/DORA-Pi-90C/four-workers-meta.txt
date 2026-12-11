@@ -1,0 +1,9 @@
+start_utc=2026-06-05T21:08:13Z
+host=ubuntu2404
+boot_id=de430c07-f0c9-41b1-86fe-426911581829
+duration_s=600
+interval_s=5
+workers=4
+memory_mib_per_worker=192
+stop_temp_c=90.0
+thermal_zones=thermal_zone0:soc-thermal,thermal_zone1:bigcore-thermal,thermal_zone2:little-core-thermal,thermal_zone3:ddr-thermal,thermal_zone4:npu-thermal,thermal_zone5:gpu-thermal

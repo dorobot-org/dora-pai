@@ -1,0 +1,23 @@
+--- reference-main.py	2026-12-11 15:06:27.539082869 +0800
++++ main.py	2026-12-11 15:06:27.554081794 +0800
+@@ -447,7 +447,7 @@
+     soak.add_argument("--interval", type=int, default=30, help="记录间隔，秒，最少 2 秒")
+     soak.add_argument("--workers", type=int, help="工作进程数，默认约占可用 CPU 的 75%%")
+     soak.add_argument("--memory-mib", type=int, default=16, help="每个进程的缓冲区，MiB")
+-    soak.add_argument("--stop-temp", type=float, default=85, help="停测温度，摄氏度，最高 85")
++    soak.add_argument("--stop-temp", type=float, default=85, help="停测温度，摄氏度，本轮诊断最高 90")
+     soak.add_argument("--thermal-zone", action="append", help="温控热区，使用 probe 的编号:类型，可重复")
+     monitor = commands.add_parser("guard", help="监控温度并在停测时结束 DORA 业务驱动的进程组")
+     monitor.add_argument("--output", type=Path, required=True)
+@@ -455,8 +455,9 @@
+     monitor.add_argument("--thermal-zone", action="append", required=True)
+     monitor.add_argument("driver", nargs=argparse.REMAINDER, help="-- 后提供业务驱动命令与参数")
+     args = parser.parse_args()
+-    if args.command != "probe" and not 0 < args.stop_temp <= 85:
+-        parser.error("停测温度必须大于 0 °C 且不超过 85 °C")
++    max_stop_temp = 90 if args.command == "soak" else 85
++    if args.command != "probe" and not 0 < args.stop_temp <= max_stop_temp:
++        parser.error(f"停测温度必须大于 0 °C 且不超过 {max_stop_temp} °C")
+     if platform.system() != "Linux":
+         parser.error("请在 DORA-PAI 的 Linux 系统上运行")
+     try:

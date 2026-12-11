@@ -1,0 +1,5 @@
+[c
+resize: Terminal is not VT100-compatible
+2026-06-05T21:08:13Z INFO 启动 4 个工作进程，计划运行 600 秒
+2026-06-05T21:18:13Z INFO 测试结束，状态 pass
+PAI_STAGE_EXIT=0
