@@ -1,0 +1,25 @@
+{
+  "status": "pass",
+  "elapsed_s": 3600.01,
+  "stop_temp_c": 90.0,
+  "temperature_samples": 121,
+  "temp_samples_valid": 121,
+  "temp_first_c": 62.845,
+  "temp_peak_c": 83.153,
+  "final_15_min_range_c": 1.8460000000000036,
+  "final_15_min_endpoints_c": [
+    81.307,
+    83.153
+  ],
+  "batches": 76181,
+  "median_rate_10_to_25_min": 21.265,
+  "median_rate_final_15_min": 20.915,
+  "first_cpu_cooling_s": 10.001000000000204,
+  "cpu_cooling_samples": 359,
+  "cpu_samples": 360,
+  "median_busy_cores_at_90pct": 8,
+  "heartbeats": 58,
+  "heartbeat_passes": 58,
+  "max_heartbeat_gap_s": 66.0,
+  "boot_ids_agree": true
+}

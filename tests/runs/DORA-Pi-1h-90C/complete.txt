@@ -1,0 +1,5 @@
+status=pass
+elapsed_s=3600.06
+load_elapsed_s=3600.01
+end_utc=2026-06-05T23:33:22Z
+end_boot_id=de430c07-f0c9-41b1-86fe-426911581829

@@ -1,0 +1,6 @@
+stop_temp_c=90
+board_thermal_controls=unchanged
+duration_s=3600
+interval_s=30
+workers=8
+memory_mib_per_worker=192

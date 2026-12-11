@@ -1,0 +1,23 @@
+utc=2026-06-05T22:33:18Z
+host=ubuntu2404
+model=rp-rk3576
+os_release=PRETTY_NAME="Ubuntu 24.04.4 LTS"
+NAME="Ubuntu"
+VERSION_ID="24.04"
+VERSION="24.04.4 LTS (Noble Numbat)"
+VERSION_CODENAME=noble
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=noble
+LOGO=ubuntu-logo
+kernel=6.1.118
+arch=aarch64
+boot_id=de430c07-f0c9-41b1-86fe-426911581829
+uptime_s=25012.72
+available_cpus=8
+memory_available_kib=7478764
+thermal_zones_mC={'thermal_zone0:soc-thermal': 58230, 'thermal_zone1:bigcore-thermal': 59153, 'thermal_zone2:little-core-thermal': 60076, 'thermal_zone3:ddr-thermal': 58230, 'thermal_zone4:npu-thermal': 56384, 'thermal_zone5:gpu-thermal': 59153}
