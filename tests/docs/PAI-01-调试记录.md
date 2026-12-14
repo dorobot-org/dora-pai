@@ -52,3 +52,9 @@ adb -s 4b23e55b980fe0c0 shell
 独立心跳 58 次全部成功，最大间隔 66 秒，起止 boot ID 一致。重启 ADB 后板端任务继续运行，最终正常退出。 [预跑报告](../runs/DORA-Pi-1h-90C/DORA-Pi-一小时预跑报告.md) · [温度采样](../runs/DORA-Pi-1h-90C/samples.tsv) · [各核频率](../runs/DORA-Pi-1h-90C/cpu-detail.tsv) · [心跳](../runs/DORA-Pi-1h-90C/heartbeat.tsv) · [结束记录](../runs/DORA-Pi-1h-90C/complete.txt)
 
 ![一小时预跑温度、频率与吞吐曲线](../runs/DORA-Pi-1h-90C/thermal-curve.png)
+
+## 72 小时长稳测试
+
+8 worker，每 worker 192 MiB，自动停测线为 90°C。CPU／内存合成负载持续 **259,200.01 秒**，严格验收通过。温度峰值 84.1°C，压测事件无错误或警告，4,096 次服务器心跳全部成功，起止 boot ID 一致。
+
+板载温控介入后观察到降频。吞吐中位数从首个稳态小时的 20.93 批／秒降至末小时的 19.26 批／秒，降幅约 8.0%，低于测试计划的复测门槛。实际 DORA 业务未纳入本轮验收。 [完整报告](../runs/DORA-Pi-72h-90C/DORA-Pi-72小时长稳测试报告.md)
