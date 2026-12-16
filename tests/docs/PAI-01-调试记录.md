@@ -4,12 +4,17 @@ DORA-Pi 实板压测。设备树型号为 `rp-rk3576`，板端主机名为 `ubun
 
 ## 连接方式
 
-用 USB 数据线将板卡接到本机，在本机终端运行以下命令。板端 shell 为 `root`（UID 0），实测未提示密码。
+**左边接 ADB，右边接调试串口。** 左右按 PAI-01 实测时的摆放方向区分。用 USB 数据线将板卡接到 Linux 主机，在主机上运行 `lsusb` 核对接口。
 
-```sh
-adb devices -l
-adb -s 4b23e55b980fe0c0 shell
-```
+| 板端接口 | 主机识别结果 | 连接命令 | 退出方式 |
+| --- | --- | --- | --- |
+| 左边 · USB ADB | Rockchip `2207:0006` | `adb -s 4b23e55b980fe0c0 shell` | 输入 `exit` |
+| 右边 · CH340 调试串口 | CH340 `1a86:7523` | `busybox microcom -s 115200 /dev/ttyUSB0` | 按 `Ctrl+X` |
+
+- **ADB** 接入后先运行 `adb devices -l`，确认序列号后的状态为 `device`。表中序列号属于 PAI-01，换板时使用实际序列号。
+- **串口** 接入后运行 `ls /dev/ttyUSB*`，按实际设备名连接，波特率为 `115200`。连接后按回车显示提示符。只接串口时，`adb devices -l` 不会列出这块板子。
+
+两种方式实测均可进入板端 `root` 终端（UID 0），未提示密码。
 
 ## 90°C 温控诊断
 
